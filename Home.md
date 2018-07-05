@@ -8,3 +8,5 @@ Welcome to the github_web_course wiki!
 
 
 General information on [Github Wikis](https://help.github.com/categories/wiki/)
+
+![]( github_web_course/img/CRUK_CI _logo.jpg )
