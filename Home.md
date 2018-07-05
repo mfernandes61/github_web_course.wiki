@@ -6,7 +6,7 @@ Welcome to the github_web_course wiki!
 
 ***
 
-
+Direct link to [Using Github Wikis](https://github.com/mfernandes61/github_web_course/wiki/Using-Github-Wikis)
 General information on [Github Wikis](https://help.github.com/categories/wiki/)
 
 [[https://raw.githubusercontent.com/mfernandes61/github_web_course/master/img/CRUK_CI%20_logo.jpg]]
